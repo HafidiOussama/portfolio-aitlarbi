@@ -1,44 +1,33 @@
 :root {
-    --primary-color: #e0569b;        /* Rose élégant */
-    --primary-light: #f3a6c8;        /* Rose clair */
-    --primary-dark: #b93d7a;         /* Rose foncé */
-
-    --secondary-color: #2c2f4a;      /* Violet/gris profond */
-    --accent-color: #9b59b6;         /* Violet doux */
-
-    --text-color: #2d2d2d;
-    --text-light: #ffffff;
-
+    --primary-color: #3734db;
+    --primary-light: #5dade2;
+    --primary-dark: #2980b9;
+    --secondary-color: #1f242d;
+    --accent-color: #1abc9c;
+    --text-color: #333;
+    --text-light: #f8f9fa;
     --bg-color: #ffffff;
-    --bg-secondary: #fdf2f8;         /* Fond rose très léger */
+    --bg-secondary: #f5f7fa;
     --card-bg: #ffffff;
-
-    --shadow: 0 15px 35px rgba(224, 86, 155, 0.18);
-
-    --transition: all 0.4s ease;
-    --gradient: linear-gradient(135deg, #e0569b, #f3a6c8);
-    --gradient-dark: linear-gradient(135deg, #b93d7a, #e0569b);
+    --shadow: 0 10px 30px rgba(52, 152, 219, 0.15);
+    --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    --gradient: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+    --gradient-dark: linear-gradient(135deg, var(--primary-dark), var(--primary-color));
 }
-
 
 .dark-mode {
-    --primary-color: #f3a6c8;
-    --primary-light: #f8cfe0;
-    --primary-dark: #e0569b;
-
-    --secondary-color: #1e1e2e;
-    --accent-color: #c39bd3;
-
+    --primary-color: #3734db;
+    --primary-light: #5dade2;
+    --primary-dark: #2980b9;
+    --secondary-color: #1f242d;
+    --accent-color: #1abc9c;
     --text-color: #f8f9fa;
-    --text-light: #ffffff;
-
+    --text-light: #f8f9fa;
     --bg-color: #121212;
-    --bg-secondary: #1e1e2e;
-    --card-bg: #25253a;
-
-    --shadow: 0 15px 35px rgba(224, 86, 155, 0.25);
+    --bg-secondary: #1e1e1e;
+    --card-bg: #1f242d;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
-
 
 * {
     margin: 0;
